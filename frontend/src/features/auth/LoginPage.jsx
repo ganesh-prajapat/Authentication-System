@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import FormInput from "./components/FormInput";
-import {login} from "./apis/useLoginApi"
+import {login} from "./apis/LoginAPI"
 import {toast} from "react-toastify"
 
 export default function Login() {
