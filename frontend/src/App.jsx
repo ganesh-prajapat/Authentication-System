@@ -1,10 +1,16 @@
-import React from "react";
-
+import { BrowserRouter } from "react-router-dom";
+import AppRoutes from "./routes/AppRoutes";
+import { ToastContainer } from "react-toastify";
 const App = () => {
   return (
-    <div className="text-red-800 text-5xl flex justify-center items-center h-screen">
-      <span>Authentication System</span>
-    </div>
+    <BrowserRouter>
+      <AppRoutes />
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        newestOnTop
+      />
+    </BrowserRouter>
   );
 };
 
